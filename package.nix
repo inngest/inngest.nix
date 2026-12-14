@@ -8,22 +8,22 @@ let
   sources = {
     x86_64-linux = {
       platform = "linux_amd64";
-      hash = "sha256-nWX9aWjQd6xzUNpiYL1+hmsB/hGltUk/htCiiqeasPg=";
+      hash = "sha256-veg64LcSCJn9i3K+vmnUqiqQFn6JoeLZm98OD8nX1ks=";
     };
     aarch64-linux = {
       platform = "linux_arm64";
-      hash = "sha256-cRB1N4SYgdxGDVJvCFDG/cY1BfTfcQBunAY8vM+X9LY=";
+      hash = "sha256-OOrFZO374DVDdsyGSsed8yzjHBMUZ0iKJ2oZFigmIMk=";
     };
     aarch64-darwin = {
       platform = "darwin_arm64";
-      hash = "sha256-QahBCpNmgOvuUg7ApsxMmPio2p8kEP6rpz11yLbHiHE=";
+      hash = "sha256-YexKqdmkEwgldYvyB1oDvWSD4pjuKzq2oA4hbczVSIU=";
     };
   };
   source = sources.${stdenvNoCC.hostPlatform.system};
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "inngest";
-  version = "1.53.0";
+  version = "1.56.0";
 
   strictDeps = true;
   src = fetchurl {
